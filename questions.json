@@ -1,0 +1,85 @@
+{
+  "heading": "G10How to write a News Article(MCQs)",
+  "topics": [
+    {
+      "heading": "How to write a News Article",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following sentence using the correct option:<br>",
+      "<b>The leader spoke __________ during the negotiation, carefully choosing each word so as not to offend either side.</b>"
+    ],
+    "options": [
+      { "text": "schismatic" },
+      { "text": "circumspectly" },
+      { "text": "amalgamation" },
+      { "text": "bring forth" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word schismatic?"
+    ],
+    "options": [
+      { "text": "Someone who causes or promotes division within a group" },
+      { "text": "Someone who speaks cautiously" },
+      { "text": "A process of combining different things" },
+      { "text": "The act of producing a new idea" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the following sentence using the correct option:",
+      "<br><b>The new policy may __________ significant changes in the way schools evaluate students.</b>"
+    ],
+    "options": [
+      { "text": "bring about" },
+      { "text": "circumspectly" },
+      { "text": "schismatic" },
+      { "text": "amalgamation" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "What does the word amalgamation most nearly mean?"
+    ],
+    "options": [
+      { "text": "A sudden disagreement between people" },
+      { "text": "A careful action" },
+      { "text": "A combination or merging of different things" },
+      { "text": "The act of revealing a secret" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the following sentence using the correct option:",
+      "<br><b>The scientist hoped the experiment would __________ new evidence that could support the theory.</b>"
+    ],
+    "options": [
+      { "text": "schismatic" },
+      { "text": "bring forth" },
+      { "text": "circumspectly" },
+      { "text": "amalgamation" }
+    ],
+    "answer": 1
+  }
+
+
+
+]
+
+
+
+
+    }
+  ]
+}
